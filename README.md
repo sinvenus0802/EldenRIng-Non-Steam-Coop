@@ -11,7 +11,7 @@ Play **Elden Ring Seamless Co-op** with friends using an easy one-click launcher
 
 ---
 
-## How to Install (5 Easy Steps)
+## How to Install (6 Easy Steps)
 
 1. **Download** `SeamlessCoop-Pack-v0.2.0.zip` from the [**Releases page**](https://github.com/sinvenus0802/EldenRIng-Non-Steam-Coop/releases/latest).
 2. **Extract the entire zip** into one folder (keep all files together — do **not** run it from inside the zip).
