@@ -15,10 +15,11 @@ Play **Elden Ring Seamless Co-op** with friends using an easy one-click launcher
 
 1. **Download** `SeamlessCoop-Pack-v0.2.0.zip` from the [**Releases page**](https://github.com/sinvenus0802/EldenRIng-Non-Steam-Coop/releases/latest).
 2. **Extract the entire zip** into one folder (keep all files together — do **not** run it from inside the zip).
-3. Open **`ersc-gui.exe`**.
+3. **Paste the `"Paste these inside game"` files** into your `ELDEN RING\Game` folder before opening `ersc-gui.exe` (if present in your package).
+4. Open **`ersc-gui.exe`**.
    - *If Windows SmartScreen shows a warning:* click **More info → Run anyway**.
-4. On the **Overview** tab, click **Auto-Detect** (or **Browse**) to select your **`ELDEN RING\Game`** folder (the folder that contains `eldenring.exe`).
-5. Go to the **Mod Files** tab and click **Install SeamlessCoop Files**.
+5. On the **Overview** tab, click **Auto-Detect** (or **Browse**) to select your **`ELDEN RING\Game`** folder (the folder that contains `eldenring.exe`).
+6. Go to the **Mod Files** tab and click **Install SeamlessCoop Files**.
 
 ---
 
