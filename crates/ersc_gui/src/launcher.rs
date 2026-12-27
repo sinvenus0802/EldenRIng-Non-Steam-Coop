@@ -111,12 +111,7 @@ pub fn launch_ersc(mod_dir: &Path, game_dir: &Path) -> io::Result<PathBuf> {
         ));
     }
 
-    Command::new(&launcher)
-        .arg("--game-dir")
-        .arg(work_dir)
-        .arg("--spacewar")
-        .current_dir(work_dir)
-        .spawn()?;
+    Command::new(&launcher).current_dir(work_dir).spawn()?;
     Ok(work_dir.to_path_buf())
 }
 
