@@ -1,0 +1,7 @@
+[package]
+name = "ersc_ach_bridge"
+version = "0.1.0"
+edition = "2021"
+
+# Zero external dependencies — keeps binary tiny (~250 KB) like sinvenus_ach_bridge.exe.
+[dependencies]

@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ersc_gui",
+    "crates/ersc_ach_bridge",
+]
