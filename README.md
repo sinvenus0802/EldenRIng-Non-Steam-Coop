@@ -46,7 +46,7 @@ Play **Elden Ring Seamless Co-op** with friends using an easy one-click launcher
 ## Common Questions & Troubleshooting
 
 - **Do my friends need to download anything else?**
-  No. Everything needed (`ersc.dll`, `ersc_launcher.exe`, `steam_api64.dll`, `ersc_ach_bridge.exe`, `sinvenus_coop.dll`) is already inside the zip.
+  Everything for the GUI launcher, achievement bridge, and Seamless Co-op (`ersc-gui.exe`, `ersc_ach_bridge.exe`, `sinvenus_coop.dll`, `ersc_launcher.exe`, `steam_api64.dll`, and `SeamlessCoop\`) is already inside the zip. Any additional third-party online/network files are **not** bundled here — add your own if your setup requires them.
 - **Do Steam achievements still work?**
   Yes. Achievements unlock on your real Elden Ring (`1245620`) account automatically (Steam only pops achievements you haven't already unlocked).
 - **Steam says "Playing" after I close the game:**
